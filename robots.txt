@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /invoice.html
-Disallow: /thankyou.html
-Disallow: /gallery.html
+Disallow: /Gallery-Photos/
+
 Sitemap: https://primegrillcleaner.com/sitemap.xml
