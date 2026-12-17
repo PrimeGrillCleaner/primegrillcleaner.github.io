@@ -115,6 +115,19 @@
     .about h3 { font-size: 1.2rem; margin-bottom: 0.4rem; }
     .about p { color: var(--muted); }
 
+
+    /* FAQ */
+    .faq details { border-bottom: 1px solid var(--line); padding: 0.9rem 0; }
+    .faq details:first-of-type { border-top: 1px solid var(--line); }
+    .faq summary { cursor: pointer; font-weight: bold; list-style: none; position: relative; padding-right: 1.8rem; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; position: absolute; right: 0.2rem; top: -0.1rem; font-size: 1.4rem; font-weight: normal; color: var(--accent-dark); }
+    .faq details[open] summary::after { content: "\2013"; }
+    .faq details p { color: var(--muted); margin-top: 0.6rem; }
+
+    /* Sticky call bar (phones only) */
+    .callbar { display: none; }
+
     footer { background: var(--dark); color: #bbb; padding: 1.3rem 0; font-size: 0.88rem; }
     .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; }
     footer a { color: #fff; }
@@ -126,6 +139,10 @@
       .nav-right a.hide-sm { display: none; }
       form { grid-template-columns: 1fr; }
       section { padding: 2.4rem 0; }
+      footer { padding-bottom: 5rem; }
+      .callbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; gap: 0.6rem; padding: 0.6rem 0.8rem calc(0.6rem + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -2px 8px rgba(0,0,0,0.08); transition: transform 0.2s; }
+      .callbar .btn { flex: 1; padding: 0.8rem 0.5rem; }
+      .callbar.away { transform: translateY(110%); }
     }
     @media (prefers-reduced-motion: reduce) { .track { animation: none; } html { scroll-behavior: auto; } }
   </style>
@@ -138,6 +155,7 @@
       <div class="nav-right">
         <a class="hide-sm" href="#services">Services</a>
         <a class="hide-sm" href="#pricing">Pricing</a>
+        <a class="hide-sm" href="#faq">FAQ</a>
         <a class="hide-sm" href="#contact">Contact</a>
         <a class="phone" href="tel:+13657790612">(365) 779&#8209;0612</a>
       </div>
@@ -207,6 +225,32 @@
       </div>
     </section>
 
+    <section class="faq" id="faq">
+      <div class="wrap">
+        <h2>Common questions</h2>
+        <details>
+          <summary>How much does it cost?</summary>
+          <p>$125&ndash;$250 per barbecue, depending on size, buildup and location. You get a quote before any work starts, and there are no hidden fees.</p>
+        </details>
+        <details>
+          <summary>What kinds of grills do you clean?</summary>
+          <p>Gas, charcoal and pellet grills. If you&rsquo;re not sure about yours, choose &ldquo;Other / Not sure&rdquo; in the form and I&rsquo;ll let you know.</p>
+        </details>
+        <details>
+          <summary>Are the products safe?</summary>
+          <p>Yes. I use eco&#8209;friendly, non&#8209;toxic products.</p>
+        </details>
+        <details>
+          <summary>Where do you work?</summary>
+          <p>I&rsquo;m based in Burlington and serve the GTA and Muskoka.</p>
+        </details>
+        <details>
+          <summary>How do I book?</summary>
+          <p>Send the short form below or call (365)&nbsp;779&#8209;0612. I&rsquo;ll get back to you with a quote.</p>
+        </details>
+      </div>
+    </section>
+
     <section class="photos">
       <div class="wrap">
         <p>Already a customer? Enter your job number to see your photos.</p>
@@ -220,23 +264,20 @@
           <h2>Book a cleaning</h2>
           <form action="https://formsubmit.co/43d083221893f1112fbf7a537895a07d" method="POST">
             <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="New cleaning request">
             <input type="hidden" name="_next" value="https://primegrillcleaner.com/thankyou.html">
 
             <div>
               <label for="name">Name</label>
-              <input id="name" name="name" type="text" required />
-            </div>
-            <div>
-              <label for="email">Email</label>
-              <input id="email" name="email" type="email" required />
+              <input id="name" name="name" type="text" autocomplete="name" required />
             </div>
             <div>
               <label for="phone">Phone</label>
-              <input id="phone" name="phone" type="tel" />
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required />
             </div>
             <div>
               <label for="city">City / Town</label>
-              <input id="city" name="city" type="text" required />
+              <input id="city" name="city" type="text" autocomplete="address-level2" required />
             </div>
             <div>
               <label for="grill-type">Grill Type</label>
@@ -247,17 +288,9 @@
                 <option>Other / Not sure</option>
               </select>
             </div>
-            <div>
-              <label for="size">Grill Size</label>
-              <input id="size" name="size" type="text" placeholder="e.g., 4&#8209;burner" />
-            </div>
             <div class="full">
-              <label for="details">Condition &amp; Details</label>
-              <textarea id="details" name="details" placeholder="Age, how often it&rsquo;s used, buildup&hellip;"></textarea>
-            </div>
-            <div class="full">
-              <label for="date">Preferred Timeframe</label>
-              <input id="date" name="date" type="text" placeholder="e.g., weekends" />
+              <label for="details">Anything else? (optional)</label>
+              <textarea id="details" name="details" placeholder="Grill size, how dirty it is, when works for you&hellip;"></textarea>
             </div>
             <div class="full">
               <button type="submit" class="btn">Send request</button>
@@ -283,6 +316,11 @@
     </div>
   </footer>
 
+  <div class="callbar" id="callbar">
+    <a href="tel:+13657790612" class="btn btn-dark">Call</a>
+    <a href="#contact" class="btn">Get a quote</a>
+  </div>
+
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -299,6 +337,15 @@
       }
       range.addEventListener("input", function () { set(range.value); });
       set(range.value);
+    })();
+
+    (function () {
+      var bar = document.getElementById("callbar");
+      var contact = document.getElementById("contact");
+      if (!bar || !contact || !("IntersectionObserver" in window)) return;
+      new IntersectionObserver(function (e) {
+        bar.classList.toggle("away", e[0].isIntersecting);
+      }, { threshold: 0.15 }).observe(contact);
     })();
   </script>
 </body>
