@@ -4,20 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Prime Grill Cleaner | Eco-Friendly BBQ Deep Cleaning in the GTA and Muskoka</title>
-  <meta name="description" content="Eco-friendly BBQ deep cleaning in the Greater Toronto Area and Muskoka. Grates, burners and firebox cleaned like new. Prices from $125&ndash;$250 per BBQ." />
+  <meta name="description" content="Eco-friendly BBQ deep cleaning in the Greater Toronto Area and Muskoka. Grates, burners and firebox cleaned like new. Prices from $125 to $250 per BBQ." />
   <link rel="canonical" href="https://primegrillcleaner.com/" />
-  <meta name="theme-color" content="#151515" />
+  <meta name="theme-color" content="#1D1B1A" />
 
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
   <meta property="og:site_name" content="Prime Grill Cleaner" />
   <meta property="og:title" content="Prime Grill Cleaner | Eco-Friendly BBQ Deep Cleaning in the GTA and Muskoka" />
-  <meta property="og:description" content="Eco-friendly BBQ deep cleaning in the GTA and Muskoka. Prices from $125&ndash;$250 per BBQ." />
+  <meta property="og:description" content="Eco-friendly BBQ deep cleaning in the GTA and Muskoka. Prices from $125 to $250 per BBQ." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://primegrillcleaner.com/" />
   <meta property="og:image" content="https://primegrillcleaner.com/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;800&display=swap" />
 
   <script type="application/ld+json">
   {
@@ -34,277 +38,276 @@
     "description": "Eco-friendly BBQ deep cleaning in the Greater Toronto Area and Muskoka."
   }
   </script>
+
   <style>
-    :root { --accent: #D28369; --accent-dark: #b8654b; --ink: #222; --muted: #666; --line: #e3e3e3; --gray: #f4f4f4; --dark: #151515; --max: 1040px; }
+    :root { --char: #1D1B1A; --steel: #F4F7F8; --steel-2: #DCE4E8; --rule: #C5D0D5; --blue: #1F6A8E; --blue-dark: #17566F; --text: #3B3836; --pad: 2.5rem; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: #fff; line-height: 1.55; font-size: 16px; }
+    body { font-family: 'Barlow', Arial, Helvetica, sans-serif; color: var(--char); background: var(--steel); line-height: 1.5; font-size: 1.1875rem; }
     a { color: inherit; text-decoration: none; }
     img { max-width: 100%; display: block; }
-    h1, h2 { line-height: 1.2; }
-    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+    :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+    header :focus-visible, .price :focus-visible, footer :focus-visible { outline-color: #fff; }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 0 var(--pad); }
+    h1, h2 { line-height: 1.05; letter-spacing: -0.02em; }
+    h2 { font-size: 1.9rem; font-weight: 700; }
 
-    /* Header */
-    header { background: var(--dark); color: #fff; }
-    .nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 0.5rem; padding-bottom: 0.5rem; }
-    .logo img { height: 62px; width: auto; }
-    .nav-right { display: flex; align-items: center; gap: 1.5rem; font-size: 0.95rem; }
-    .nav-right a:hover { color: var(--accent); }
-    .phone { font-weight: bold; }
-
-    /* Buttons */
-    .btn { display: inline-block; font: inherit; font-weight: bold; padding: 0.75rem 1.4rem; border: 0; border-radius: 4px; background: var(--accent); color: #111; cursor: pointer; text-align: center; }
-    .btn:hover { background: #dc927b; }
-    .btn-dark { background: #222; color: #fff; }
+    .btn { display: inline-block; font: inherit; font-weight: 700; font-size: 1.125rem; background: var(--blue); color: #fff; padding: 1rem 1.9rem; border: 0; border-radius: 3px; cursor: pointer; text-align: center; }
+    .btn:hover { background: var(--blue-dark); }
+    .btn-dark { background: var(--char); }
     .btn-dark:hover { background: #000; }
 
-    /* Hero */
-    .hero { padding: 2.5rem 0; }
-    .hero-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2.5rem; align-items: center; }
-    .hero h1 { font-size: 2.4rem; margin-bottom: 0.8rem; }
-    .hero p { color: var(--muted); font-size: 1.1rem; margin-bottom: 1.4rem; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; }
-    .btn-outline { background: transparent; border: 2px solid #222; color: #222; padding: 0.65rem 1.3rem; }
-    .btn-outline:hover { background: #222; color: #fff; }
+    /* Header */
+    header { background: var(--char); color: #fff; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 0.4rem; padding-bottom: 0.4rem; }
+    .logo img { height: 54px; width: auto; }
+    .nav-right { display: flex; align-items: center; gap: 1.6rem; font-size: 1rem; }
+    .nav-right a:hover { text-decoration: underline; }
+    .phone { font-weight: 700; font-size: 1.125rem; }
 
-    /* Before / after */
-    .compare { --pos: 50%; position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 4px; background: #333; user-select: none; -webkit-user-select: none; }
-    .compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
-    .compare .after-wrap { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
-    .compare .tag { position: absolute; top: 0.7rem; z-index: 3; font-size: 0.72rem; font-weight: bold; text-transform: uppercase; color: #fff; padding: 0.25rem 0.55rem; border-radius: 3px; pointer-events: none; transition: opacity 0.2s; }
-    .compare .tag-after { left: 0.7rem; background: #2f6f52; }
-    .compare .tag-before { right: 0.7rem; background: #5d4f45; }
-    .compare .line { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 3px; margin-left: -1.5px; background: #fff; z-index: 2; pointer-events: none; }
-    .compare .knob { position: absolute; top: 50%; left: var(--pos); transform: translate(-50%, -50%); width: 34px; height: 34px; border-radius: 50%; background: var(--accent); border: 2px solid #fff; display: flex; align-items: center; justify-content: center; z-index: 2; pointer-events: none; }
-    .compare .knob svg { width: 16px; height: 16px; fill: #111; }
-    .compare input[type="range"] { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; z-index: 4; touch-action: pan-y; -webkit-appearance: none; appearance: none; }
+    /* Hero photos */
+    .hero { display: flex; background: var(--char); }
+    .hero figure { flex: 1 1 50%; min-width: 0; height: clamp(300px, 42vw, 540px); position: relative; }
+    .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .hero figcaption { position: absolute; top: 1.5rem; padding: 0.5rem 0.9rem; font-weight: 600; font-size: 1rem; }
+    .hero .before figcaption { left: 1.5rem; background: var(--char); color: #fff; }
+    .hero .after figcaption { right: 1.5rem; background: var(--steel); color: var(--char); }
+
+    /* Headline */
+    .intro { padding: 4rem 0 3.5rem; }
+    .intro .wrap { display: flex; flex-wrap: wrap; gap: 2.5rem; align-items: flex-end; justify-content: space-between; }
+    .intro h1 { flex: 2 1 520px; font-size: clamp(2.5rem, 6.2vw, 4.75rem); font-weight: 800; line-height: 0.98; letter-spacing: -0.03em; }
+    .intro-side { flex: 1 1 320px; max-width: 400px; display: flex; flex-direction: column; gap: 1.4rem; }
+    .intro-side p { font-size: 1.25rem; color: var(--text); }
+    .intro-side .btn { align-self: flex-start; }
+
+    /* What I clean */
+    .clean { padding-bottom: 4rem; }
+    .clean .wrap > div { border-top: 2px solid var(--char); padding-top: 2.5rem; display: flex; flex-wrap: wrap; gap: 1.5rem 3rem; }
+    .clean h2 { flex: 1 1 200px; }
+    .clean ul { flex: 3 1 560px; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3rem; }
+    .clean li { padding: 0.9rem 0; border-bottom: 1px solid var(--rule); }
 
     /* Reviews */
-    .reviews { background: var(--gray); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 1.2rem 0; overflow: hidden; }
-    .track { display: flex; align-items: flex-start; width: max-content; animation: scroll 60s linear infinite; }
-    .reviews:hover .track { animation-play-state: paused; }
-    .review { flex: 0 0 320px; width: 320px; padding-right: 2rem; margin-right: 2rem; border-right: 1px solid var(--line); white-space: normal; font-size: 0.92rem; line-height: 1.45; }
-    .review b { display: block; margin-top: 0.4rem; font-size: 0.85rem; }
-    .review .stars { color: var(--accent-dark); margin-right: 0.4rem; letter-spacing: 1px; }
-    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .reviews { background: var(--steel-2); padding: 4rem 0; }
+    .reviews h2 { margin-bottom: 2rem; }
+    .reviews .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 3.5rem; }
+    .reviews p { font-size: 1.1875rem; }
+    .reviews b { display: block; margin-top: 0.4rem; }
 
-    /* Sections */
-    section { padding: 3rem 0; }
-    h2 { font-size: 1.7rem; margin-bottom: 1rem; }
-    .gray { background: var(--gray); }
-    ul.ticks { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 2rem; }
-    ul.ticks li { padding-left: 1.4rem; position: relative; }
-    ul.ticks li::before { content: "\2713"; position: absolute; left: 0; color: var(--accent-dark); font-weight: bold; }
-
-    .price { font-size: 2.2rem; font-weight: bold; }
-    .price small { font-size: 1rem; font-weight: normal; color: var(--muted); }
-    .note { color: var(--muted); margin: 0.5rem 0 1.2rem; }
-
-    .photos { text-align: center; padding: 2.2rem 0; }
-    .photos p { color: var(--muted); margin-bottom: 0.9rem; }
-
-    /* Contact */
-    .contact-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3rem; align-items: start; }
-    form { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
-    .full { grid-column: 1 / -1; }
-    label { display: block; font-size: 0.85rem; font-weight: bold; margin-bottom: 0.2rem; }
-    input, textarea, select { width: 100%; padding: 0.6rem; border: 1px solid #bbb; border-radius: 4px; font: inherit; background: #fff; color: var(--ink); }
-    textarea { min-height: 80px; resize: vertical; }
-    input:focus, textarea:focus, select:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
-    .about img { width: 120px; height: 120px; object-fit: cover; object-position: 50% 30%; border-radius: 50%; margin-bottom: 0.8rem; }
-    .about h3 { font-size: 1.2rem; margin-bottom: 0.4rem; }
-    .about p { color: var(--muted); }
-
+    /* Price */
+    .price { background: var(--char); color: #fff; padding: 4rem 0; }
+    .price .wrap { display: flex; flex-wrap: wrap; gap: 2rem 2.5rem; align-items: center; justify-content: space-between; }
+    .price strong { font-size: clamp(3rem, 8vw, 5.25rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
+    .price p { flex: 1 1 340px; max-width: 460px; font-size: 1.25rem; color: #D9D5D1; }
 
     /* FAQ */
-    .faq details { border-bottom: 1px solid var(--line); padding: 0.9rem 0; }
-    .faq details:first-of-type { border-top: 1px solid var(--line); }
-    .faq summary { cursor: pointer; font-weight: bold; list-style: none; position: relative; padding-right: 1.8rem; }
+    .faq { padding: 4rem 0; }
+    .faq h2 { margin-bottom: 1.5rem; }
+    .faq .list { max-width: 820px; }
+    .faq details { border-bottom: 1px solid var(--rule); padding: 1rem 0; }
+    .faq details:first-child { border-top: 1px solid var(--rule); }
+    .faq summary { cursor: pointer; font-weight: 600; list-style: none; position: relative; padding-right: 2rem; }
     .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; position: absolute; right: 0.2rem; top: -0.1rem; font-size: 1.4rem; font-weight: normal; color: var(--accent-dark); }
-    .faq details[open] summary::after { content: "\2013"; }
-    .faq details p { color: var(--muted); margin-top: 0.6rem; }
+    .faq summary::after { content: "+"; position: absolute; right: 0.2rem; top: -0.15rem; font-size: 1.6rem; font-weight: 400; color: var(--blue); }
+    .faq details[open] summary::after { content: "\2212"; }
+    .faq details p { color: var(--text); margin-top: 0.6rem; }
 
-    /* Sticky call bar (phones only) */
+    /* About + Booking */
+    .about { background: var(--steel-2); padding: 4rem 0; }
+    .about .wrap { display: flex; flex-wrap: wrap; gap: 2rem 3rem; align-items: flex-start; }
+    .about img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; }
+    .about .text { flex: 1 1 320px; max-width: 760px; }
+    .about h2 { margin-bottom: 0.8rem; }
+    .about p { color: var(--text); }
+    .about p + p { margin-top: 0.8rem; }
+    .about a.mail { text-decoration: underline; }
+
+    .book { padding: 4.5rem 0; }
+    .book .wrap { display: flex; flex-wrap: wrap; gap: 2.5rem 3.5rem; }
+    .book .lead { flex: 1 1 320px; display: flex; flex-direction: column; gap: 1.1rem; }
+    .book h2 { font-size: clamp(2.2rem, 4vw, 2.75rem); font-weight: 800; }
+    .book .lead p { color: var(--text); max-width: 380px; }
+    .book .lead .alt { font-size: 1.0625rem; }
+    .book .lead .alt a { text-decoration: underline; font-weight: 600; }
+    form { flex: 1 1 460px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
+    label { display: flex; flex-direction: column; gap: 0.4rem; font-weight: 600; font-size: 1.0625rem; }
+    .full { grid-column: 1 / -1; }
+    input, select, textarea { font: inherit; font-weight: 400; padding: 0.8rem; border: 1px solid #8FA1A9; border-radius: 3px; background: #fff; color: var(--char); width: 100%; }
+    textarea { min-height: 90px; resize: vertical; }
+    form .btn { justify-self: start; }
+
+    footer { background: var(--char); color: #BDB8B3; padding: 1.4rem 0; font-size: 0.95rem; }
+    .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; }
+    footer a { color: #fff; text-decoration: underline; }
+
     .callbar { display: none; }
 
-    footer { background: var(--dark); color: #bbb; padding: 1.3rem 0; font-size: 0.88rem; }
-    .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; }
-    footer a { color: #fff; }
-
     @media (max-width: 800px) {
-      .hero-grid, .contact-grid { grid-template-columns: 1fr; gap: 1.8rem; }
-      .hero h1 { font-size: 2rem; }
-      ul.ticks { grid-template-columns: 1fr; }
+      :root { --pad: 1.25rem; }
+      body { font-size: 1.0625rem; }
       .nav-right a.hide-sm { display: none; }
+      .hero { flex-direction: column; }
+      .hero figure { flex: none; height: 260px; }
+      .intro { padding: 2.5rem 0 2.5rem; }
+      .clean ul { grid-template-columns: 1fr; }
+      .reviews .grid { grid-template-columns: 1fr; gap: 1.8rem; }
+      .reviews, .price, .faq, .about { padding: 2.8rem 0; }
+      .book { padding: 3rem 0; }
       form { grid-template-columns: 1fr; }
-      section { padding: 2.4rem 0; }
       footer { padding-bottom: 5rem; }
-      .callbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; gap: 0.6rem; padding: 0.6rem 0.8rem calc(0.6rem + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -2px 8px rgba(0,0,0,0.08); transition: transform 0.2s; }
+      .callbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; gap: 0.6rem; padding: 0.6rem 0.8rem calc(0.6rem + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--rule); box-shadow: 0 -2px 8px rgba(0,0,0,0.08); transition: transform 0.2s; }
       .callbar .btn { flex: 1; padding: 0.8rem 0.5rem; }
       .callbar.away { transform: translateY(110%); }
     }
-    @media (prefers-reduced-motion: reduce) { .track { animation: none; } html { scroll-behavior: auto; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .callbar { transition: none; } }
   </style>
 </head>
 
 <body>
   <header>
     <nav class="wrap nav">
-      <a class="logo" href="#home"><img src="prime-logo.png" alt="Prime Grill Cleaner" /></a>
+      <a class="logo" href="#top"><img src="prime-logo.png" alt="Prime Grill Cleaner" /></a>
       <div class="nav-right">
-        <a class="hide-sm" href="#services">Services</a>
-        <a class="hide-sm" href="#pricing">Pricing</a>
         <a class="hide-sm" href="#faq">FAQ</a>
-        <a class="hide-sm" href="#contact">Contact</a>
-        <a class="phone" href="tel:+13657790612">(365) 779&#8209;0612</a>
+        <a class="hide-sm" href="gallery.html">Your photos</a>
+        <a class="phone" href="tel:+13657790612">(365)&nbsp;779&#8209;0612</a>
       </div>
     </nav>
   </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="wrap hero-grid">
-        <div>
-          <h1>Eco&#8209;friendly BBQ deep cleaning in the GTA &amp; Muskoka</h1>
-          <p>Non&#8209;toxic products. Your grill cleaned inside and out, so it looks and cooks like new.</p>
-          <div class="hero-actions">
-            <a href="#contact" class="btn">Book a cleaning</a>
-            <a href="tel:+13657790612" class="btn btn-outline">Call now</a>
-          </div>
-        </div>
-
-        <div class="compare" id="heroCompare">
-          <img src="hero-before.jpg" alt="Grill grates before cleaning" fetchpriority="high" decoding="async" />
-          <div class="after-wrap">
-            <img src="hero-after.jpg" alt="Grill grates after cleaning" />
-          </div>
-          <span class="tag tag-before">Before</span>
-          <span class="tag tag-after">After</span>
-          <input type="range" min="0" max="100" step="0.1" value="50" aria-label="Drag to compare before and after" />
-          <div class="line"></div>
-          <div class="knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l-7 7 7 7V5zm8 0v14l7-7-7-7z"/></svg></div>
-        </div>
-      </div>
-    </section>
-
-    <div class="reviews" aria-label="Customer reviews">
-      <div class="track">
-        <div class="review"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Couldn&rsquo;t be more happy with the experience!  Andre was super responsive, timely and my BBQ looks amazing!&rdquo;<b>David R., Bigwin</b></div>
-        <div class="review"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Andre arrived on time and had all the equipment needed, he was very friendly and efficient, brought my bbq back to life. I highly recommend his services&rdquo;<b>Ted P., Bigwin</b></div>
-        <div class="review"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Andre is a Master Class BBQ cleaner. The attention to every detail of the BBQ was very impressive. The Pride in his work was clearly evident. If you need a clean BBQ, Andre is your man!&rdquo;<b>Gil S., Apsley</b></div>
-        <div class="review"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Our grill hadn&rsquo;t been properly cleaned in years, so it was a big task.  Andre tackled it with a positive attitude and a smile&hellip;he did a great job.  I would highly recommend Andre and his grill cleaning service.&rdquo;<b>Brian H., Bigwin</b></div>
-        <!-- duplicate for seamless loop -->
-        <div class="review" aria-hidden="true"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Couldn&rsquo;t be more happy with the experience!  Andre was super responsive, timely and my BBQ looks amazing!&rdquo;<b>David R., Bigwin</b></div>
-        <div class="review" aria-hidden="true"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Andre arrived on time and had all the equipment needed, he was very friendly and efficient, brought my bbq back to life. I highly recommend his services&rdquo;<b>Ted P., Bigwin</b></div>
-        <div class="review" aria-hidden="true"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Andre is a Master Class BBQ cleaner. The attention to every detail of the BBQ was very impressive. The Pride in his work was clearly evident. If you need a clean BBQ, Andre is your man!&rdquo;<b>Gil S., Apsley</b></div>
-        <div class="review" aria-hidden="true"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Our grill hadn&rsquo;t been properly cleaned in years, so it was a big task.  Andre tackled it with a positive attitude and a smile&hellip;he did a great job.  I would highly recommend Andre and his grill cleaning service.&rdquo;<b>Brian H., Bigwin</b></div>
-      </div>
+  <main id="top">
+    <div class="hero">
+      <figure class="before">
+        <img src="hero-before.jpg" alt="Grill burners caked in carbon before cleaning" fetchpriority="high" decoding="async" />
+        <figcaption>Before</figcaption>
+      </figure>
+      <figure class="after">
+        <img src="hero-after.jpg" alt="Open grill with clean stainless steel after cleaning" decoding="async" />
+        <figcaption>After</figcaption>
+      </figure>
     </div>
 
-    <section id="services">
+    <section class="intro">
       <div class="wrap">
-        <h2>What&rsquo;s included</h2>
-        <ul class="ticks">
-          <li>Grates, burners, heat plates &amp; firebox deep cleaned</li>
-          <li>Drip trays &amp; grease catchers cleaned</li>
-          <li>Burners unclogged for even flames</li>
-          <li>Exterior degreased &amp; polished</li>
-          <li>Eco&#8209;friendly, non&#8209;toxic products</li>
-          <li>Extras: grill cover, side burner, safety check</li>
-        </ul>
+        <h1>From burnt-on grease to bare steel.</h1>
+        <div class="intro-side">
+          <p>BBQ deep cleaning in the GTA and Muskoka, with eco-friendly, non-toxic products.</p>
+          <a class="btn" href="#contact">Book a cleaning</a>
+        </div>
       </div>
     </section>
 
-    <section class="gray" id="pricing">
+    <section class="clean" id="services">
       <div class="wrap">
-        <h2>Pricing</h2>
-        <p class="price">$125&ndash;$250 <small>per barbecue</small></p>
-        <p class="note">Based on grill size, buildup and location. No hidden fees, and you get a quote before any work starts.</p>
-        <a href="#contact" class="btn">Get a quote</a>
+        <div>
+          <h2>What I clean</h2>
+          <ul>
+            <li>Grates</li>
+            <li>Burners, unclogged for even flames</li>
+            <li>Heat plates and firebox</li>
+            <li>Drip trays and grease catchers</li>
+            <li>Exterior, degreased and polished</li>
+            <li>Extras: grill cover, side burner, safety check</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" aria-labelledby="rev-h">
+      <div class="wrap">
+        <h2 id="rev-h">What customers say</h2>
+        <div class="grid">
+          <p>&ldquo;Couldn&rsquo;t be more happy with the experience! Andre was super responsive, timely and my BBQ looks amazing!&rdquo;<b>David R., Bigwin</b></p>
+          <p>&ldquo;Andre arrived on time and had all the equipment needed, he was very friendly and efficient, brought my bbq back to life. I highly recommend his services&rdquo;<b>Ted P., Bigwin</b></p>
+          <p>&ldquo;Andre is a Master Class BBQ cleaner. The attention to every detail of the BBQ was very impressive. The Pride in his work was clearly evident. If you need a clean BBQ, Andre is your man!&rdquo;<b>Gil S., Apsley</b></p>
+          <p>&ldquo;Our grill hadn&rsquo;t been properly cleaned in years, so it was a big task. Andre tackled it with a positive attitude and a smile&hellip;he did a great job. I would highly recommend Andre and his grill cleaning service.&rdquo;<b>Brian H., Bigwin</b></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="price" id="pricing">
+      <div class="wrap">
+        <strong>$125&ndash;$250</strong>
+        <p>Per barbecue, based on size, buildup and location. You get a quote before any work starts, and there are no hidden fees.</p>
       </div>
     </section>
 
     <section class="faq" id="faq">
       <div class="wrap">
         <h2>Common questions</h2>
-        <details>
-          <summary>How much does it cost?</summary>
-          <p>$125&ndash;$250 per barbecue, depending on size, buildup and location. You get a quote before any work starts, and there are no hidden fees.</p>
-        </details>
-        <details>
-          <summary>What kinds of grills do you clean?</summary>
-          <p>Gas, charcoal and pellet grills. If you&rsquo;re not sure about yours, choose &ldquo;Other / Not sure&rdquo; in the form and I&rsquo;ll let you know.</p>
-        </details>
-        <details>
-          <summary>Are the products safe?</summary>
-          <p>Yes. I use eco&#8209;friendly, non&#8209;toxic products.</p>
-        </details>
-        <details>
-          <summary>Where do you work?</summary>
-          <p>I&rsquo;m based in Burlington and serve the GTA and Muskoka.</p>
-        </details>
-        <details>
-          <summary>How do I book?</summary>
-          <p>Send the short form below or call (365)&nbsp;779&#8209;0612. I&rsquo;ll get back to you with a quote.</p>
-        </details>
+        <div class="list">
+          <details>
+            <summary>How much does it cost?</summary>
+            <p>$125 to $250 per barbecue, depending on size, buildup and location. You get a quote before any work starts, and there are no hidden fees.</p>
+          </details>
+          <details>
+            <summary>What kinds of grills do you clean?</summary>
+            <p>Gas, charcoal and pellet grills. If you&rsquo;re not sure about yours, choose &ldquo;Other / Not sure&rdquo; in the form and I&rsquo;ll let you know.</p>
+          </details>
+          <details>
+            <summary>Are the products safe?</summary>
+            <p>Yes. I use eco&#8209;friendly, non&#8209;toxic products.</p>
+          </details>
+          <details>
+            <summary>Where do you work?</summary>
+            <p>I&rsquo;m based in Burlington and serve the GTA and Muskoka.</p>
+          </details>
+          <details>
+            <summary>How do I book?</summary>
+            <p>Send the short form below or call (365)&nbsp;779&#8209;0612. I&rsquo;ll get back to you with a quote.</p>
+          </details>
+        </div>
       </div>
     </section>
 
-    <section class="photos">
+    <section class="about" id="about-me">
       <div class="wrap">
-        <p>Already a customer? Enter your job number to see your photos.</p>
-        <a href="gallery.html" class="btn btn-dark">Before &amp; after photos</a>
+        <img src="andre-photo.jpg" alt="Andre, owner of Prime Grill Cleaner" loading="lazy" decoding="async" width="300" height="300" />
+        <div class="text">
+          <h2>Hi, I&rsquo;m Andre</h2>
+          <p>I started Prime Grill Cleaner because I wanted grilling to be simple, safe, and enjoyable, without the hassle of scrubbing your own BBQ or breathing in harsh chemicals. I treat every grill like it&rsquo;s my own, using eco&#8209;friendly products and taking the time to get every corner right.</p>
+          <p>Based in Burlington and proudly serving the GTA and Muskoka. Reach out and I&rsquo;ll get back to you with a quote.</p>
+          <p><a class="mail" href="mailto:andreproulx603@gmail.com">andreproulx603@gmail.com</a></p>
+        </div>
       </div>
     </section>
 
-    <section id="contact" style="border-top:1px solid var(--line)">
-      <div class="wrap contact-grid">
-        <div>
+    <section class="book" id="contact">
+      <div class="wrap">
+        <div class="lead">
           <h2>Book a cleaning</h2>
-          <form action="https://formsubmit.co/43d083221893f1112fbf7a537895a07d" method="POST">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_subject" value="New cleaning request">
-            <input type="hidden" name="_next" value="https://primegrillcleaner.com/thankyou.html">
-
-            <div>
-              <label for="name">Name</label>
-              <input id="name" name="name" type="text" autocomplete="name" required />
-            </div>
-            <div>
-              <label for="phone">Phone</label>
-              <input id="phone" name="phone" type="tel" autocomplete="tel" required />
-            </div>
-            <div>
-              <label for="city">City / Town</label>
-              <input id="city" name="city" type="text" autocomplete="address-level2" required />
-            </div>
-            <div>
-              <label for="grill-type">Grill Type</label>
-              <select id="grill-type" name="grill-type">
-                <option>Gas BBQ</option>
-                <option>Charcoal BBQ</option>
-                <option>Pellet Grill</option>
-                <option>Other / Not sure</option>
-              </select>
-            </div>
-            <div class="full">
-              <label for="details">Anything else? (optional)</label>
-              <textarea id="details" name="details" placeholder="Grill size, how dirty it is, when works for you&hellip;"></textarea>
-            </div>
-            <div class="full">
-              <button type="submit" class="btn">Send request</button>
-            </div>
-          </form>
+          <p>Send a few details and I&rsquo;ll get back to you with a quote.</p>
+          <p class="alt">Already a customer? <a href="gallery.html">See your before and after photos</a>.</p>
         </div>
 
-        <aside class="about" id="about-me">
-          <img src="andre-photo.jpg" alt="Andre, owner of Prime Grill Cleaner" loading="lazy" decoding="async" width="240" height="240" />
-          <h3>Hi, I&rsquo;m Andre</h3>
-          <p>I started Prime Grill Cleaner because I wanted grilling to be simple, safe, and enjoyable, without the hassle of scrubbing your own BBQ or breathing in harsh chemicals. I treat every grill like it&rsquo;s my own, using eco&#8209;friendly products and taking the time to get every corner right.</p>
-          <p style="margin-top:0.8rem">Based in Burlington and proudly serving the GTA and Muskoka. Reach out and I&rsquo;ll get back to you with a quote.</p>
-          <p style="margin-top:0.8rem"><a href="mailto:andreproulx603@gmail.com" style="text-decoration:underline">andreproulx603@gmail.com</a></p>
-        </aside>
+        <form action="https://formsubmit.co/43d083221893f1112fbf7a537895a07d" method="POST">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_subject" value="New cleaning request">
+          <input type="hidden" name="_next" value="https://primegrillcleaner.com/thankyou.html">
+
+          <label>Name
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>Phone
+            <input name="phone" type="tel" autocomplete="tel" required />
+          </label>
+          <label>City or town
+            <input name="city" type="text" autocomplete="address-level2" required />
+          </label>
+          <label>Grill type
+            <select name="grill-type">
+              <option>Gas BBQ</option>
+              <option>Charcoal BBQ</option>
+              <option>Pellet Grill</option>
+              <option>Other / Not sure</option>
+            </select>
+          </label>
+          <label class="full">Anything else? (optional)
+            <textarea name="details" placeholder="Grill size, how dirty it is, when works for you"></textarea>
+          </label>
+          <button type="submit" class="btn full">Send request</button>
+        </form>
       </div>
     </section>
   </main>
@@ -312,7 +315,7 @@
   <footer>
     <div class="wrap foot">
       <div>&copy; <span id="year"></span> Prime Grill Cleaner</div>
-      <div>GTA &amp; Muskoka &middot; <a href="tel:+13657790612">(365) 779&#8209;0612</a></div>
+      <div>Burlington. Serving the GTA and Muskoka. <a href="tel:+13657790612">(365)&nbsp;779&#8209;0612</a></div>
     </div>
   </footer>
 
@@ -323,22 +326,6 @@
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
-
-    (function () {
-      var box = document.getElementById("heroCompare");
-      if (!box) return;
-      var range = box.querySelector("input[type=range]");
-      var tagAfter = box.querySelector(".tag-after");
-      var tagBefore = box.querySelector(".tag-before");
-      function set(v) {
-        box.style.setProperty("--pos", v + "%");
-        tagAfter.style.opacity = v < 14 ? 0 : 1;
-        tagBefore.style.opacity = v > 86 ? 0 : 1;
-      }
-      range.addEventListener("input", function () { set(range.value); });
-      set(range.value);
-    })();
-
     (function () {
       var bar = document.getElementById("callbar");
       var contact = document.getElementById("contact");
