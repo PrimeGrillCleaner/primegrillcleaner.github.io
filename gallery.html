@@ -7,395 +7,123 @@
   <title>Before & After Gallery | Prime Grill Cleaner</title>
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;800&display=swap" />
   <style>
-    body {
-      margin: 0;
-      font-family: system-ui, sans-serif;
-      background: #1a1a1a;
-      color: #e6e6e6;
-      padding: 2rem;
-      line-height: 1.6;
-    }
- 
-    h1 {
-      text-align: center;
-      margin-bottom: 0.5rem;
-      color: #D28369;
-      font-size: 2rem;
-    }
- 
-    .subtitle {
-      text-align: center;
-      color: #bbbbbb;
-      font-size: 0.95rem;
-      margin-bottom: 2rem;
-      max-width: 32rem;
-      margin-left: auto;
-      margin-right: auto;
-    }
- 
-    .lookup-bar {
-      max-width: 420px;
-      margin: 0 auto 1rem;
-      display: flex;
-      gap: 0.6rem;
-    }
- 
-    .lookup-bar input {
-      flex: 1;
-      padding: 0.65rem 0.9rem;
-      border-radius: 0.5rem;
-      border: 1px solid #444;
-      background: #1f1f1f;
-      color: #e6e6e6;
-      font-size: 0.95rem;
-    }
- 
-    .lookup-bar input:focus {
-      outline: none;
-      border-color: #D28369;
-      box-shadow: 0 0 0 2px rgba(210, 131, 105, 0.3);
-    }
- 
-    .lookup-bar button {
-      padding: 0.65rem 1.2rem;
-      border-radius: 0.5rem;
-      border: none;
-      background: #D28369;
-      color: #111;
-      font-weight: 600;
-      cursor: pointer;
-      white-space: nowrap;
-    }
- 
-    .lookup-bar button:hover {
-      background: #dba594;
-    }
- 
-    .lookup-status {
-      text-align: center;
-      font-size: 0.85rem;
-      color: #bbbbbb;
-      margin-bottom: 1rem;
-      min-height: 1.2rem;
-    }
- 
-    .show-all-btn {
-      position: relative;
-      z-index: 5;
-      display: block;
-      margin: 0 auto 2.5rem;
-      padding: 0.5rem 1.1rem;
-      border-radius: 999px;
-      border: 1px solid #444;
-      background: transparent;
-      color: #e6e6e6;
-      font-size: 0.85rem;
-      cursor: pointer;
-      pointer-events: auto;
-    }
- 
-    .show-all-btn:hover {
-      border-color: #D28369;
-      color: #D28369;
-    }
- 
-    .no-results {
-      text-align: center;
-      color: #bbbbbb;
-      font-size: 0.95rem;
-      margin: 2rem 0;
-      display: none;
-    }
- 
-    .job-accordion {
-      max-width: 950px;
-      margin: 0 auto 1rem;
-      background: #2a2a2a;
-      border: 1px solid #3a3a3a;
-      border-radius: 0.9rem;
-      overflow: hidden;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
-    }
- 
-    .job-header {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 1rem 1.3rem;
-      background: transparent;
-      border: none;
-      color: #e6e6e6;
-      font-size: 1rem;
-      font-weight: 600;
-      cursor: pointer;
-      text-align: left;
-    }
- 
-    .job-header:hover {
-      background: #313131;
-    }
- 
-    .job-header .job-label strong {
-      color: #D28369;
-    }
- 
-    .job-header .chevron {
-      font-size: 0.9rem;
-      color: #D28369;
-      transition: transform 0.2s ease;
-    }
- 
-    .job-accordion.open .chevron {
-      transform: rotate(180deg);
-    }
- 
-    .job-content {
-      display: none;
-      padding: 0 1.3rem 1.3rem;
-    }
- 
-    .job-accordion.open .job-content {
-      display: block;
-    }
- 
-    .photo-set {
-      padding-top: 1.2rem;
-      margin-top: 1.2rem;
-      border-top: 1px solid #383838;
-    }
- 
-    .photo-set:first-child {
-      padding-top: 0;
-      margin-top: 0;
-      border-top: none;
-    }
- 
-    /* ---------- Before / After compare slider ---------- */
-    .compare-slider {
-      --pos: 8%;
-      position: relative;
-      width: 100%;
-      max-width: 700px;
-      margin: 0 auto;
-      aspect-ratio: 4 / 3;
-      border-radius: 0.7rem;
-      overflow: hidden;
-      border: 1px solid #3a3a3a;
-      background: #1f1f1f;
-      user-select: none;
-      -webkit-user-select: none;
-    }
- 
-    .compare-slider img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      pointer-events: none;
-      display: block;
-    }
- 
-    .compare-slider .img-after-wrap {
-      position: absolute;
-      inset: 0;
-      overflow: hidden;
-      clip-path: inset(0 calc(100% - var(--pos)) 0 0);
-    }
- 
-    .compare-tag {
-      position: absolute;
-      top: 0.7rem;
-      z-index: 3;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: #fff;
-      padding: 0.3rem 0.75rem;
-      border-radius: 999px;
-      pointer-events: none;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.45);
-      transition: opacity 0.2s ease;
-    }
-    .compare-tag.before-tag { right: 0.7rem; background: #6b5b52; }
-    .compare-tag.after-tag  { left: 0.7rem;  background: #2f7d5c; }
- 
-    .slider-handle {
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      left: var(--pos);
-      width: 0;
-      z-index: 2;
-      pointer-events: none;
-    }
-    .slider-handle::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      left: -1.5px;
-      width: 3px;
-      background: #fff;
-      box-shadow: 0 0 8px rgba(0,0,0,0.55);
-    }
-    .slider-knob {
-      position: absolute;
-      top: 50%;
-      left: 0;
-      transform: translate(-50%, -50%);
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background: #D28369;
-      border: 2.5px solid #fff;
-      box-shadow: 0 3px 10px rgba(0,0,0,0.5);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: transform 0.15s ease;
-    }
-    .slider-knob svg { width: 17px; height: 17px; fill: #111; }
-    .compare-slider.dragging .slider-knob { transform: translate(-50%, -50%) scale(1.12); }
- 
-    .compare-slider input[type="range"] {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      margin: 0;
-      opacity: 0;
-      cursor: ew-resize;
-      z-index: 4;
-      touch-action: pan-y;   /* horizontal drag moves slider, vertical swipe still scrolls page */
-      -webkit-appearance: none;
-      appearance: none;
-    }
-    .compare-slider input[type="range"]:focus-visible ~ .slider-handle .slider-knob {
-      outline: 3px solid #fff;
-      outline-offset: 2px;
-    }
- 
-    .compare-slider .img-missing {
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 1rem;
-      font-size: 0.8rem;
-      color: #e08a8a;
-      background: #1f1f1f;
-    }
- 
-    .single-photo {
-      max-width: 700px;
-      margin: 0 auto;
-      border-radius: 0.7rem;
-      overflow: hidden;
-      border: 1px solid #3a3a3a;
-    }
+    :root { --char:#1D1B1A; --steel:#F4F7F8; --steel-2:#DCE4E8; --rule:#C5D0D5; --blue:#1F6A8E; --blue-dark:#17566F; --text:#3B3836; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: 'Barlow', Arial, Helvetica, sans-serif; background: var(--steel); color: var(--char); line-height: 1.5; font-size: 1.125rem; }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+    .site-header { background: var(--char); color: #fff; }
+    .site-header .in { max-width: 1280px; margin: 0 auto; padding: 0.4rem 2.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .site-header img { height: 54px; width: auto; display: block; }
+    .site-header nav { display: flex; align-items: center; gap: 1.6rem; }
+    .site-header a { text-decoration: none; }
+    .site-header nav a:hover { text-decoration: underline; }
+    .site-header .phone { font-weight: 700; font-size: 1.125rem; }
+    .site-header :focus-visible { outline-color: #fff; }
+
+    .page { max-width: 950px; margin: 0 auto; padding: 3rem 1.25rem 2rem; }
+
+    h1 { text-align: left; margin: 0 0 0.6rem; color: var(--char); font-size: clamp(2.4rem, 6vw, 3.75rem); font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
+    .subtitle { text-align: left; color: var(--text); font-size: 1.1875rem; margin: 0 0 1.8rem; max-width: 36rem; }
+
+    .lookup-bar { max-width: 520px; margin: 0 0 0.6rem; display: flex; gap: 0.6rem; }
+    .lookup-bar input { flex: 1; min-width: 0; padding: 0.8rem; border-radius: 3px; border: 1px solid #8FA1A9; background: #fff; color: var(--char); font: inherit; }
+    .lookup-bar button { padding: 0.8rem 1.5rem; border-radius: 3px; border: 0; background: var(--blue); color: #fff; font: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; }
+    .lookup-bar button:hover { background: var(--blue-dark); }
+
+    .lookup-status { text-align: left; font-size: 1rem; color: var(--text); margin-bottom: 0.6rem; min-height: 1.4rem; }
+
+    .show-all-btn { position: relative; z-index: 5; display: block; margin: 0 0 2rem; padding: 0; border: 0; background: transparent; color: var(--char); font: inherit; font-size: 1rem; font-weight: 600; text-decoration: underline; cursor: pointer; }
+    .show-all-btn:hover { color: var(--blue); }
+
+    .no-results { text-align: left; color: var(--text); margin: 1.5rem 0; display: none; }
+
+    .job-accordion { margin: 0 0 0.75rem; background: #fff; border: 1px solid var(--rule); border-radius: 3px; overflow: hidden; }
+    .job-header { width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.3rem; background: transparent; border: 0; color: var(--char); font: inherit; font-size: 1.1875rem; font-weight: 600; cursor: pointer; text-align: left; }
+    .job-header:hover { background: var(--steel); }
+    .job-header .job-label strong { color: var(--blue); font-weight: 700; }
+    .job-header .chevron { font-size: 0.8rem; color: var(--blue); transition: transform 0.2s ease; }
+    .job-accordion.open .chevron { transform: rotate(180deg); }
+    .job-content { display: none; padding: 0 1.3rem 1.3rem; }
+    .job-accordion.open .job-content { display: block; }
+    .photo-set { padding-top: 1.2rem; margin-top: 1.2rem; border-top: 1px solid var(--rule); }
+    .photo-set:first-child { padding-top: 0; margin-top: 0; border-top: none; }
+
+    .compare-slider { --pos: 8%; position: relative; width: 100%; max-width: 700px; margin: 0 auto; aspect-ratio: 4 / 3; border-radius: 3px; overflow: hidden; background: var(--steel-2); user-select: none; -webkit-user-select: none; }
+    .compare-slider img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; display: block; }
+    .compare-slider .img-after-wrap { position: absolute; inset: 0; overflow: hidden; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+
+    .compare-tag { position: absolute; top: 0.8rem; z-index: 3; font-size: 0.95rem; font-weight: 600; padding: 0.4rem 0.8rem; border-radius: 0; pointer-events: none; transition: opacity 0.2s ease; }
+    .compare-tag.before-tag { right: 0.8rem; background: var(--char); color: #fff; }
+    .compare-tag.after-tag  { left: 0.8rem; background: var(--steel); color: var(--char); }
+
+    .slider-handle { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 0; z-index: 2; pointer-events: none; }
+    .slider-handle::before { content: ""; position: absolute; top: 0; bottom: 0; left: -1.5px; width: 3px; background: #fff; box-shadow: 0 0 6px rgba(0,0,0,0.4); }
+    .slider-knob { position: absolute; top: 50%; left: 0; transform: translate(-50%, -50%); width: 36px; height: 36px; border-radius: 50%; background: var(--blue); border: 2px solid #fff; display: flex; align-items: center; justify-content: center; transition: transform 0.15s ease; }
+    .slider-knob svg { width: 17px; height: 17px; fill: #fff; }
+    .compare-slider.dragging .slider-knob { transform: translate(-50%, -50%) scale(1.1); }
+
+    .compare-slider input[type="range"] { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; z-index: 4; touch-action: pan-y; -webkit-appearance: none; appearance: none; }
+    .compare-slider input[type="range"]:focus-visible ~ .slider-handle .slider-knob { outline: 3px solid var(--char); outline-offset: 2px; }
+    .compare-slider .img-missing { position: absolute; inset: 0; z-index: 1; display: none; align-items: center; justify-content: center; text-align: center; padding: 1rem; font-size: 0.9rem; color: #9b2c2c; background: var(--steel-2); }
+
+    .single-photo { max-width: 700px; margin: 0 auto; border-radius: 3px; overflow: hidden; }
     .single-photo img { display: block; width: 100%; height: auto; }
- 
-    .compare-controls {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 0.6rem;
-      margin-top: 0.75rem;
-      flex-wrap: wrap;
-    }
-    .compare-controls button {
-      padding: 0.4rem 1rem;
-      border-radius: 999px;
-      border: 1px solid #444;
-      background: transparent;
-      color: #e6e6e6;
-      font-size: 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .compare-controls button:hover { border-color: #D28369; color: #D28369; }
-    .compare-controls .hint { font-size: 0.78rem; color: #888; }
- 
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 1000;
-      background: rgba(0,0,0,0.92);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
-    }
+
+    .compare-controls { display: flex; justify-content: center; align-items: center; gap: 0.6rem; margin-top: 0.8rem; flex-wrap: wrap; }
+    .compare-controls button { padding: 0.45rem 1.1rem; border-radius: 3px; border: 1px solid #8FA1A9; background: #fff; color: var(--char); font: inherit; font-size: 1rem; font-weight: 600; cursor: pointer; }
+    .compare-controls button:hover { border-color: var(--blue); color: var(--blue); }
+    .compare-controls .hint { font-size: 0.95rem; color: var(--text); }
+
+    .lightbox { position: fixed; inset: 0; z-index: 1000; background: rgba(29,27,26,0.94); display: flex; align-items: center; justify-content: center; padding: 1rem; }
     .lightbox-inner { width: min(96vw, 1100px); }
     .lightbox .compare-slider { max-width: none; aspect-ratio: 3 / 2; max-height: 80vh; }
-    .lightbox-close {
-      position: absolute;
-      top: 0.8rem;
-      right: 1rem;
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      border: 1px solid #555;
-      background: #222;
-      color: #fff;
-      font-size: 1.6rem;
-      line-height: 1;
-      cursor: pointer;
-      z-index: 2;
-    }
-    .lightbox-close:hover { border-color: #D28369; color: #D28369; }
- 
-    .cta-box {
-      max-width: 700px;
-      margin: 2.5rem auto 0;
-      text-align: center;
-    }
-    .cta-box p { margin: 0 0 0.8rem; color: #ddd; }
-    .cta-box a {
-      display: inline-block;
-      padding: 0.6rem 1.3rem;
-      background: #D28369;
-      color: #111;
-      font-weight: 600;
-      border-radius: 999px;
-      text-decoration: none;
-    }
-    .cta-box a:hover { background: #dba594; }
- 
-    .back-btn {
-      display: block;
-      width: fit-content;
-      margin: 2.2rem auto 1rem;
-      padding: 0.3rem 0.2rem;
-      color: #999;
-      font-size: 0.9rem;
-      text-decoration: none;
-      border-bottom: 1px solid transparent;
-      transition: 0.2s;
-    }
- 
-    .back-btn:hover {
-      color: #D28369;
-      border-bottom-color: #D28369;
-    }
- 
+    .lightbox .compare-controls button { background: transparent; color: #fff; border-color: #777; }
+    .lightbox .compare-controls .hint { color: #ccc; }
+    .lightbox-close { position: absolute; top: 0.8rem; right: 1rem; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #777; background: var(--char); color: #fff; font-size: 1.6rem; line-height: 1; cursor: pointer; z-index: 2; }
+    .lightbox-close:hover { border-color: #fff; }
+
+    .cta-box { margin: 3rem 0 0; padding-top: 2rem; border-top: 2px solid var(--char); display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
+    .cta-box p { margin: 0; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; }
+    .cta-box a { display: inline-block; padding: 1rem 1.9rem; background: var(--blue); color: #fff; font-weight: 700; font-size: 1.125rem; border-radius: 3px; text-decoration: none; }
+    .cta-box a:hover { background: var(--blue-dark); }
+
+    .back-btn { display: inline-block; margin: 1.5rem 0 0; color: var(--text); font-size: 1rem; text-decoration: underline; }
+    .back-btn:hover { color: var(--blue); }
+
+    .site-footer { background: var(--char); color: #BDB8B3; padding: 1.4rem 0; font-size: 0.95rem; margin-top: 3rem; }
+    .site-footer .in { max-width: 1280px; margin: 0 auto; padding: 0 2.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; }
+    .site-footer a { color: #fff; }
+
     @media (max-width: 700px) {
+      .site-header .in, .site-footer .in { padding-left: 1.25rem; padding-right: 1.25rem; }
+      .site-header nav a.hide-sm { display: none; }
+      .page { padding-top: 2rem; }
       .compare-slider { aspect-ratio: 1 / 1; }
-      .slider-knob { width: 30px; height: 30px; }
-      .lookup-bar {
-        flex-direction: column;
-      }
+      .slider-knob { width: 32px; height: 32px; }
+      .lookup-bar { flex-direction: column; max-width: none; }
     }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
   </style>
 </head>
 <body>
+  <header class="site-header">
+    <div class="in">
+      <a href="index.html"><img src="prime-logo.png" alt="Prime Grill Cleaner" /></a>
+      <nav>
+        <a class="hide-sm" href="index.html">Home</a>
+        <a class="phone" href="tel:+13657790612">(365)&nbsp;779&#8209;0612</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
   <h1>Before &amp; After Photos</h1>
   <p class="subtitle">
     Have a job number from your invoice? Enter it below to jump straight to your photos.
@@ -414,10 +142,18 @@
  
   <div class="cta-box">
     <p>Like what you see?</p>
-    <a href="index.html">Book a Cleaning</a>
+    <a href="index.html#contact">Book a cleaning</a>
   </div>
- 
+
   <a href="index.html" class="back-btn">&larr; Back to homepage</a>
+  </main>
+
+  <footer class="site-footer">
+    <div class="in">
+      <div>&copy; <span id="year"></span> Prime Grill Cleaner</div>
+      <div>Burlington. Serving the GTA and Muskoka. <a href="tel:+13657790612">(365)&nbsp;779&#8209;0612</a></div>
+    </div>
+  </footer>
  
   <script>
     // ------------------------------------------------------------------
@@ -683,6 +419,7 @@
     document.getElementById('findBtn').addEventListener('click', lookupJob);
     document.getElementById('showAllBtn').addEventListener('click', showAll);
  
+    document.getElementById('year').textContent = new Date().getFullYear();
     renderGallery();
  
     // Direct link support: gallery.html?job=1000 opens that job automatically
